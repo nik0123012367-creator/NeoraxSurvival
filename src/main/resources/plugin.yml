@@ -1,0 +1,49 @@
+name: NeoraxSurvival
+version: 1.2.0
+main: me.neorax.survival.NeoraxSurvival
+api-version: '1.21'
+author: neoraxMC
+website: neoraxMC.aternos.me
+description: Autorski silnik Survival + Dzialki dla serwera neoraxMC.aternos.me
+commands:
+  dzialka:
+    aliases: [ps, plot, teren]
+  sethome:
+    aliases: [ustawdom]
+  home:
+    aliases: [dom]
+  delhome:
+    aliases: [usundom]
+  tpa: {}
+  tpaccept:
+    aliases: [tpyes]
+  tpdeny:
+    aliases: [tpno]
+  kasa:
+    aliases: [money, bal, balance, portfel]
+  przelej:
+    aliases: [pay]
+  eco: {}
+  sklep:
+    aliases: [shop]
+  skup:
+    aliases: [sell]
+  praca:
+    aliases: [jobs, prace]
+  rtp:
+    aliases: [losowetp, randomtp]
+  spawn: {}
+  setspawn: {}
+  warp: {}
+  setwarp: {}
+  pvp: {}
+  kit:
+    aliases: [zestaw, zestawy]
+  ec:
+    aliases: [enderchest]
+  craft:
+    aliases: [wb, workbench]
+  kosz:
+    aliases: [trash]
+  pomoc:
+    aliases: [help, komendy]

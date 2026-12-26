@@ -1,0 +1,6 @@
+# Konfiguracja NeoraxSurvival (neoraxMC.aternos.me)
+prefix: "&8[&2&lSURVIVAL&8] "
+dzialka-promien: 25
+rtp-zasieg: 3500
+startowa-kasa: 100.0
+anty-grief-powierzchnia: true
